@@ -104,3 +104,17 @@ DATA_DIR=/mnt/hdd01
 I use the [Arr-Stack from automation-avenue](https://github.com/automation-avenue/arr-new) and changed it a little bit for my needs. I simply followed what is in this tutorial.
 
 I have set up my homelab in a [Tailscale](https://tailscale.com) network that I can access from outside my home network. Each service can be reached under `http://<ip-from-homelab>:<port-number>`.
+
+### Docker commands
+
+starts only: plex gluetun and qbittorrent
+
+```shell
+docker compose up -d
+```
+
+starts everything
+
+```shell
+docker compose --profile expanded up -d
+```

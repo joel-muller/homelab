@@ -72,6 +72,8 @@ services:
     <<: *common
     container_name: sonarr
     image: ghcr.io/hotio/sonarr:latest
+    profiles:
+      - expanded
     ports:
       - 8989:8989
     volumes:
@@ -82,6 +84,8 @@ services:
     <<: *common
     container_name: radarr
     image: ghcr.io/hotio/radarr:latest
+    profiles:
+      - expanded
     ports:
       - 7878:7878
     volumes:
@@ -92,6 +96,8 @@ services:
     <<: *common
     container_name: prowlarr
     image: ghcr.io/hotio/prowlarr:latest
+    profiles:
+      - expanded
     ports:
       - 9696:9696
     volumes:
@@ -101,6 +107,8 @@ services:
     <<: *common
     container_name: bazarr
     image: ghcr.io/hotio/bazarr:latest
+    profiles:
+      - expanded
     ports:
       - 6767:6767
     volumes:
@@ -111,6 +119,8 @@ services:
     <<: *common
     container_name: jellyfin
     image: lscr.io/linuxserver/jellyfin:latest
+    profiles:
+      - expanded
     network_mode: host
     devices:
       - /dev/dri:/dev/dri
@@ -123,6 +133,8 @@ services:
     image: ghcr.io/seerr-team/seerr:latest
     init: true
     container_name: seerr
+    profiles:
+      - expanded
     ports:
       - 5055:5055
     volumes:
@@ -132,6 +144,8 @@ services:
     <<: *common
     container_name: flaresolverr
     image: ghcr.io/flaresolverr/flaresolverr:latest
+    profiles:
+      - expanded
     ports:
       - 8191:8191
     environment:
@@ -142,6 +156,8 @@ services:
     <<: *common
     container_name: recyclarr
     image: ghcr.io/recyclarr/recyclarr:latest
+    profiles:
+      - expanded
     user: 1000:1000
     volumes:
       - ${CONFIG}/recyclarr:/config
