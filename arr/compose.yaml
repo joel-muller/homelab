@@ -26,6 +26,8 @@ services:
       - /mnt/hdd01/sport:/sport:ro
       - /mnt/hdd01/data/torrents/tv:/tv2:ro
       - /mnt/hdd01/data/torrents/movies:/movies2:ro
+      - /mnt/nas/media/movies:/movies3:ro
+      - /mnt/nas/media/tv:/tv3:ro
     restart: always
 
   gluetun:
