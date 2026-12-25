@@ -13,6 +13,10 @@ services:
     volumes:
       - /home/joel/config/plex/config:/config
       - /home/joel/config/plex/transcode:/transcode
+      - /mnt/media-family/movies:/movies-nas-family:ro
+      - /mnt/media-family/tv:/tv-nas-family:ro
+      - /mnt/media/movies:/movies-nas:ro
+      - /mnt/media/tv:/tv-nas:ro
       - /mnt/hdd01/movies:/movies:ro
       - /mnt/hdd01/tv:/tv:ro
     restart: always
